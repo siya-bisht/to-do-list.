@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="text-center">TO DO LIST</h1>
+    <fieldset>
+        <div class="text">
+            <span>Today's task!</span>
+         </div> </fieldset>
+         <fieldset>
+         <div class="text1">SELECT SUBJECT!</div>
+         </fieldset>
+         <fieldset>
+         <div id="subjectsview">
+        
+            <div class="subject" onclick="openSUBJECT('ADVANCE DBMS')">
+            <span>ADVANCE DBMS</span>
+        </div>
+        
+            <div class="subject" onclick="openSUBJECT('ADVANCE JAVA')">
+            <span>ADVANCE JAVA</span>
+        </div>
+            <div class="subject" onclick="openSUBJECT('DISASTER MANAGEMENT')">
+            <span>DISASTER MANAGEMENT</span>
+       </div>
+            <div class="subject" onclick="openSUBJECT('GENERATIVE AI')">
+            <span>GENERATIVE AI</span>
+        </div>
+            <div class="subject" onclick="openSUBJECT('MACHINE LEARNING')">
+            <span>MACHINE LEARNING</span>
+            </div>
+            <div class="subject" onclick="openSUBJECT('SPRINT')">
+            <span>SPRINT</span>
+        </div>
+        
+        </div>
+        </div>
+
+        <div id="notesview" style="display: none;">
+            <button class="btn" onclick="goBack()">Back</button>
+            <h2 id="subjecttitle+
+            "></h2>
+            <div class="note-input">
+  <input type="text" id="noteInput" placeholder="Write your note..." />
+  <button class="btn" onclick="addNote()">Add</button>
+</div>
+
+<ul id="notesList"></ul>
+        </div>
+
+    </fieldset>
+    <script src="script.js"></script>
+</body>
+</html>
